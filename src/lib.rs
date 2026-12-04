@@ -94,7 +94,7 @@ impl Saml {
 
 impl TransportIdentifier for Saml {
     fn mechanism(&self) -> Mechanism {
-        xcore::mechanism::saml()
+        identify::mechanism::saml()
     }
 
     fn identify(&self, arrival: &StreamArrival<'_>) -> Result<Option<Presented>, IdentifyError> {
