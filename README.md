@@ -1,6 +1,6 @@
 # xmip-core-identify-saml
 
-Identify by saml: reads a SAML 2.0 assertion's subject and issuer, unverified, from a posted response or from the content, with the assertion riding as proof for the second gate. A technology of [xmip-core-identify](https://github.com/IlleNilsson/xmip-core-identify).
+Identify by saml: reads a SAML 2.0 assertion's subject and issuer, unverified, from a posted response or from the content, with the assertion riding as proof for the second gate. A technology of [xmip-core-identify](https://github.com/xmip-io/xmip-core-identify).
 
 The assertion is read by the estate's one XML reader (`codec::xml::tree`), the
 reader `authenticate/saml` reads the verified assertion with, and follows the
@@ -11,4 +11,4 @@ reads are the assertion's own children, the same ones the second gate reads, so 
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`.
+`xmip-io/.github@v1`.
